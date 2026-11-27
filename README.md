@@ -58,6 +58,8 @@ toggled off in settings):
 
 ## Requirements
 
+Better Calendar 1.3.1 requires Obsidian 1.8.7 or later.
+
 By default Better Calendar follows the core **Daily notes** plugin (Settings →
 Core plugins → Daily notes): its *New file location*, *Date format*, and
 *Template file location* decide where notes are found and created.
@@ -69,8 +71,8 @@ everywhere instead — Daily notes doesn't need to be enabled then.
 
 - Better Calendar appears as a tab in the right sidebar (the calendar icon in
   the sidebar's tab strip); you can also open or focus it with the command
-  **“Better Calendar: Open calendar.”** Drag it anywhere, including the main
-  editor area, where the extra width lets it show several months at once.
+  **“Better Calendar: Open calendar.”** You can drag the tab into the main
+  editor area. When there is enough space, the statistics sit beside the calendar.
 - Click a day to open/create its note. `Ctrl`/`Cmd`-click opens it in a new tab.
 - The command **“Better Calendar: Write to today's diary”** opens the pane and
   puts the cursor straight into the quick-input box.
@@ -140,6 +142,8 @@ segments, entry insertion/parsing (`diary.ts`), word counting + caching
 (`panel.ts`), highlight evaluation + caching (`highlights.ts`), the view
 (`view.ts`), settings (`settings.ts` / `settingsTab.ts`), and the plugin entry
 point (`main.ts`).
+
+For the project decision log and guidance on recording changes in direction, see [AGENTS.md](AGENTS.md).
 
 ## License
 
