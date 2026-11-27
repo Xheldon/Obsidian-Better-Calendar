@@ -143,7 +143,9 @@ segments, entry insertion/parsing (`diary.ts`), word counting + caching
 (`view.ts`), settings (`settings.ts` / `settingsTab.ts`), and the plugin entry
 point (`main.ts`).
 
-For the project decision log and guidance on recording changes in direction, see [AGENTS.md](AGENTS.md).
+To find the project notes, run `obsidian vault=Xheldon vault info=path` with the
+Obsidian desktop CLI and open `Developer/ObsidianBetterCalendarPlugin/` under
+the returned vault root. See [AGENTS.md](AGENTS.md) for the decision log and when to update it.
 
 ## License
 
